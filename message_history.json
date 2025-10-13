@@ -1,0 +1,554 @@
+[
+    {
+        "battery_voltage": 3.079,
+        "humidity": 67.5,
+        "motion": 7064,
+        "temperature": 23.49,
+        "received_at": "2025-10-09 03:41:34",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.078,
+        "humidity": 68.3,
+        "motion": 7064,
+        "temperature": 23.65,
+        "received_at": "2025-10-09 03:51:34",
+        "last_battery_percentage": 6.5
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 68.6,
+        "motion": 7064,
+        "temperature": 23.75,
+        "received_at": "2025-10-09 04:01:33",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.08,
+        "humidity": 68.9,
+        "motion": 7064,
+        "temperature": 23.82,
+        "received_at": "2025-10-09 04:11:33",
+        "last_battery_percentage": 6.7
+    },
+    {
+        "battery_voltage": 3.08,
+        "humidity": 68.3,
+        "motion": 7064,
+        "temperature": 23.69,
+        "received_at": "2025-10-09 04:21:33",
+        "last_battery_percentage": 6.7
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 68.5,
+        "motion": 7064,
+        "temperature": 23.76,
+        "received_at": "2025-10-09 04:31:33",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.078,
+        "humidity": 68.2,
+        "motion": 7064,
+        "temperature": 23.83,
+        "received_at": "2025-10-09 04:41:33",
+        "last_battery_percentage": 6.5
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 68.1,
+        "motion": 7064,
+        "temperature": 23.83,
+        "received_at": "2025-10-09 04:51:33",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 68.2,
+        "motion": 7064,
+        "temperature": 23.83,
+        "received_at": "2025-10-09 05:01:32",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 68.5,
+        "motion": 7064,
+        "temperature": 23.86,
+        "received_at": "2025-10-09 05:11:32",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.078,
+        "humidity": 69,
+        "motion": 7064,
+        "temperature": 23.87,
+        "received_at": "2025-10-09 05:21:32",
+        "last_battery_percentage": 6.5
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 69.5,
+        "motion": 7064,
+        "temperature": 23.9,
+        "received_at": "2025-10-09 05:31:32",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 69.8,
+        "motion": 7064,
+        "temperature": 23.86,
+        "received_at": "2025-10-09 05:41:32",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.081,
+        "humidity": 70.3,
+        "motion": 7064,
+        "temperature": 23.8,
+        "received_at": "2025-10-09 05:51:32",
+        "last_battery_percentage": 6.7
+    },
+    {
+        "battery_voltage": 3.08,
+        "humidity": 70.1,
+        "motion": 7064,
+        "temperature": 23.8,
+        "received_at": "2025-10-09 06:01:31",
+        "last_battery_percentage": 6.7
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 69.2,
+        "motion": 7064,
+        "temperature": 23.73,
+        "received_at": "2025-10-09 06:11:31",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 68.8,
+        "motion": 7064,
+        "temperature": 23.76,
+        "received_at": "2025-10-09 06:21:31",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.076,
+        "humidity": 68.7,
+        "motion": 7064,
+        "temperature": 23.77,
+        "received_at": "2025-10-09 06:31:31",
+        "last_battery_percentage": 6.3
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 69,
+        "motion": 7064,
+        "temperature": 23.8,
+        "received_at": "2025-10-09 06:41:31",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.077,
+        "humidity": 68.6,
+        "motion": 7064,
+        "temperature": 23.75,
+        "received_at": "2025-10-09 06:51:31",
+        "last_battery_percentage": 6.4
+    },
+    {
+        "battery_voltage": 3.078,
+        "humidity": 69.3,
+        "motion": 7064,
+        "temperature": 23.8,
+        "received_at": "2025-10-09 07:01:30",
+        "last_battery_percentage": 6.5
+    },
+    {
+        "battery_voltage": 3.078,
+        "humidity": 69.3,
+        "motion": 7064,
+        "temperature": 23.83,
+        "received_at": "2025-10-09 07:11:30",
+        "last_battery_percentage": 6.5
+    },
+    {
+        "battery_voltage": 3.08,
+        "humidity": 69.4,
+        "motion": 7064,
+        "temperature": 23.83,
+        "received_at": "2025-10-09 07:21:30",
+        "last_battery_percentage": 6.7
+    },
+    {
+        "battery_voltage": 3.078,
+        "humidity": 69.8,
+        "motion": 7064,
+        "temperature": 23.89,
+        "received_at": "2025-10-09 07:31:30",
+        "last_battery_percentage": 6.5
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 69.1,
+        "motion": 7064,
+        "temperature": 23.89,
+        "received_at": "2025-10-09 07:41:30",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 69.3,
+        "motion": 7064,
+        "temperature": 23.86,
+        "received_at": "2025-10-09 07:51:29",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 69.9,
+        "motion": 7064,
+        "temperature": 23.92,
+        "received_at": "2025-10-09 08:01:29",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.077,
+        "humidity": 69.6,
+        "motion": 7064,
+        "temperature": 23.96,
+        "received_at": "2025-10-09 08:11:29",
+        "last_battery_percentage": 6.4
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 68.5,
+        "motion": 7064,
+        "temperature": 24,
+        "received_at": "2025-10-09 08:21:29",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.08,
+        "humidity": 69.5,
+        "motion": 7064,
+        "temperature": 24,
+        "received_at": "2025-10-09 08:31:29",
+        "last_battery_percentage": 6.7
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 69.6,
+        "motion": 7064,
+        "temperature": 24.03,
+        "received_at": "2025-10-09 08:41:29",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.078,
+        "humidity": 69.3,
+        "motion": 7064,
+        "temperature": 24.03,
+        "received_at": "2025-10-09 08:51:28",
+        "last_battery_percentage": 6.5
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 69.6,
+        "motion": 7064,
+        "temperature": 24.07,
+        "received_at": "2025-10-09 09:01:28",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.08,
+        "humidity": 69.4,
+        "motion": 7064,
+        "temperature": 24.16,
+        "received_at": "2025-10-09 09:11:28",
+        "last_battery_percentage": 6.7
+    },
+    {
+        "battery_voltage": 3.078,
+        "humidity": 69.6,
+        "motion": 7064,
+        "temperature": 24.2,
+        "received_at": "2025-10-09 09:21:28",
+        "last_battery_percentage": 6.5
+    },
+    {
+        "battery_voltage": 3.077,
+        "humidity": 69.9,
+        "motion": 7064,
+        "temperature": 24.3,
+        "received_at": "2025-10-09 09:31:28",
+        "last_battery_percentage": 6.4
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 69.7,
+        "motion": 7064,
+        "temperature": 24.34,
+        "received_at": "2025-10-09 09:41:28",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.08,
+        "humidity": 69.8,
+        "motion": 7064,
+        "temperature": 24.41,
+        "received_at": "2025-10-09 09:51:27",
+        "last_battery_percentage": 6.7
+    },
+    {
+        "battery_voltage": 3.078,
+        "humidity": 69.7,
+        "motion": 7064,
+        "temperature": 24.47,
+        "received_at": "2025-10-09 10:01:27",
+        "last_battery_percentage": 6.5
+    },
+    {
+        "battery_voltage": 3.077,
+        "humidity": 69.4,
+        "motion": 7064,
+        "temperature": 24.55,
+        "received_at": "2025-10-09 10:11:27",
+        "last_battery_percentage": 6.4
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 69.2,
+        "motion": 7064,
+        "temperature": 24.62,
+        "received_at": "2025-10-09 10:21:27",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.078,
+        "humidity": 68.5,
+        "motion": 7064,
+        "temperature": 24.69,
+        "received_at": "2025-10-09 10:31:27",
+        "last_battery_percentage": 6.5
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 66.8,
+        "motion": 7064,
+        "temperature": 24.79,
+        "received_at": "2025-10-09 10:41:27",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.078,
+        "humidity": 68.1,
+        "motion": 7064,
+        "temperature": 24.86,
+        "received_at": "2025-10-09 10:51:26",
+        "last_battery_percentage": 6.5
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 67.3,
+        "motion": 7064,
+        "temperature": 25.02,
+        "received_at": "2025-10-09 11:01:26",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 70.2,
+        "motion": 7064,
+        "temperature": 25.21,
+        "received_at": "2025-10-09 11:31:26",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.078,
+        "humidity": 68.4,
+        "motion": 7064,
+        "temperature": 25.23,
+        "received_at": "2025-10-09 11:41:25",
+        "last_battery_percentage": 6.5
+    },
+    {
+        "battery_voltage": 3.078,
+        "humidity": 67.4,
+        "motion": 7064,
+        "temperature": 25.23,
+        "received_at": "2025-10-09 11:51:25",
+        "last_battery_percentage": 6.5
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 67,
+        "motion": 7064,
+        "temperature": 25.23,
+        "received_at": "2025-10-09 12:01:25",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 67,
+        "motion": 7064,
+        "temperature": 25.21,
+        "received_at": "2025-10-09 12:11:25",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.08,
+        "humidity": 66.5,
+        "motion": 7064,
+        "temperature": 25.14,
+        "received_at": "2025-10-09 12:31:25",
+        "last_battery_percentage": 6.7
+    },
+    {
+        "battery_voltage": 3.08,
+        "humidity": 65.6,
+        "motion": 7064,
+        "temperature": 25.13,
+        "received_at": "2025-10-09 12:41:24",
+        "last_battery_percentage": 6.7
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 65.9,
+        "motion": 7064,
+        "temperature": 25.1,
+        "received_at": "2025-10-09 12:51:24",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.08,
+        "humidity": 66.1,
+        "motion": 7064,
+        "temperature": 25.13,
+        "received_at": "2025-10-09 13:01:24",
+        "last_battery_percentage": 6.7
+    },
+    {
+        "battery_voltage": 3.08,
+        "humidity": 66.6,
+        "motion": 7064,
+        "temperature": 25.2,
+        "received_at": "2025-10-09 13:11:24",
+        "last_battery_percentage": 6.7
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 67.2,
+        "motion": 7064,
+        "temperature": 25.23,
+        "received_at": "2025-10-09 13:21:24",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.077,
+        "humidity": 67.5,
+        "motion": 7064,
+        "temperature": 25.27,
+        "received_at": "2025-10-09 13:31:24",
+        "last_battery_percentage": 6.4
+    },
+    {
+        "battery_voltage": 3.078,
+        "humidity": 67.3,
+        "motion": 7064,
+        "temperature": 25.36,
+        "received_at": "2025-10-09 13:41:23",
+        "last_battery_percentage": 6.5
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 67.8,
+        "motion": 7064,
+        "temperature": 25.37,
+        "received_at": "2025-10-09 13:51:23",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 67.7,
+        "motion": 7064,
+        "temperature": 25.45,
+        "received_at": "2025-10-09 14:01:23",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 67.6,
+        "motion": 7064,
+        "temperature": 25.48,
+        "received_at": "2025-10-09 14:11:23",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.078,
+        "humidity": 67.6,
+        "motion": 7064,
+        "temperature": 25.56,
+        "received_at": "2025-10-09 14:21:23",
+        "last_battery_percentage": 6.5
+    },
+    {
+        "battery_voltage": 3.078,
+        "humidity": 66.7,
+        "motion": 7064,
+        "temperature": 25.58,
+        "received_at": "2025-10-09 14:31:23",
+        "last_battery_percentage": 6.5
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 66.5,
+        "motion": 7064,
+        "temperature": 25.64,
+        "received_at": "2025-10-09 14:41:22",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.08,
+        "humidity": 65.8,
+        "motion": 7064,
+        "temperature": 25.63,
+        "received_at": "2025-10-09 14:51:22",
+        "last_battery_percentage": 6.7
+    },
+    {
+        "battery_voltage": 3.078,
+        "humidity": 65.6,
+        "motion": 7064,
+        "temperature": 25.65,
+        "received_at": "2025-10-09 15:01:22",
+        "last_battery_percentage": 6.5
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 65.3,
+        "motion": 7064,
+        "temperature": 25.69,
+        "received_at": "2025-10-09 15:11:22",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 65.2,
+        "motion": 7064,
+        "temperature": 25.72,
+        "received_at": "2025-10-09 15:21:22",
+        "last_battery_percentage": 6.6
+    },
+    {
+        "battery_voltage": 3.079,
+        "humidity": 65.3,
+        "motion": 7064,
+        "temperature": 25.72,
+        "received_at": "2025-10-09 15:31:22",
+        "last_battery_percentage": 6.6
+    }
+]
