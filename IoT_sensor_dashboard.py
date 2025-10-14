@@ -28,8 +28,9 @@ def convert_image_to_base64(image_path):
         st.warning(f"Background image not found: {image_path}")
         return None
 
-# Load background image
-image_base64 = convert_image_to_base64("C:/Users/user/Desktop/IOT PROJECT/images/pexels-ekamelev-813872.jpg")
+# Load background image using relative path
+image_base64 = convert_image_to_base64("images/pexels-ekamelev-813872.jpg")
+
 
 # Set up Streamlit UI
 st.set_page_config(page_title="IoT Environmental Dashboard", layout="wide")
@@ -255,20 +256,20 @@ def predict_time_of_day(df, field):
     predictions = model.predict(times)
     return dict(zip(["Morning", "Noon", "Evening", "Night"], predictions))
 
-# Function to load images safely
+# Function to load images safely with relative paths
 def load_image(image_path):
     try:
         return Image.open(image_path)
     except Exception as e:
-        st.error(f"Failed to load image: {image_path}. Error: {e}")
+        st.warning(f"Failed to load image: {image_path}")
         return None
 
-# Load temperature and humidity images
+# Load temperature and humidity images using relative paths
 temperature_images = {
-    "Morning": load_image("C:/Users/user/Desktop/IOT PROJECT/images/Morning.png"),
-    "Noon": load_image("C:/Users/user/Desktop/IOT PROJECT/images/Noon.png"),
-    "Evening": load_image("C:/Users/user/Desktop/IOT PROJECT/images/Evening.png"),
-    "Night": load_image("C:/Users/user/Desktop/IOT PROJECT/images/Night.png")
+    "Morning": load_image("images/Morning.png"),
+    "Noon": load_image("images/Noon.png"),
+    "Evening": load_image("images/Evening.png"),
+    "Night": load_image("images/Night.png")
 }
 
 humidity_images = temperature_images.copy()
@@ -293,12 +294,12 @@ if not df.empty:
             font-weight: bold;
             font-size: 18px;
             margin-bottom: 10px;
-            color: #333;
+            color: white;
         }
         .prediction-value {
             font-size: 22px;
             font-weight: bold;
-            color: #333;
+            color: white;
         }
         </style>
     """, unsafe_allow_html=True)
@@ -310,7 +311,7 @@ if not df.empty:
         with temp_cols[i]:
             st.markdown("<div class='prediction-card'>", unsafe_allow_html=True)
             if temperature_images[period]:
-                st.image(temperature_images[period], width='stretch')
+                st.image(temperature_images[period], width=250)
             st.markdown(f"<div class='prediction-title'>{period}</div>", unsafe_allow_html=True)
             st.markdown(f"<div class='prediction-value'>{value:.2f} °C</div>", unsafe_allow_html=True)
             st.markdown("</div>", unsafe_allow_html=True)
@@ -322,7 +323,7 @@ if not df.empty:
         with hum_cols[i]:
             st.markdown("<div class='prediction-card'>", unsafe_allow_html=True)
             if humidity_images[period]:
-                st.image(humidity_images[period], width='stretch')
+                st.image(humidity_images[period], width=250)
             st.markdown(f"<div class='prediction-title'>{period}</div>", unsafe_allow_html=True)
             st.markdown(f"<div class='prediction-value'>{value:.2f} %</div>", unsafe_allow_html=True)
             st.markdown("</div>", unsafe_allow_html=True)
