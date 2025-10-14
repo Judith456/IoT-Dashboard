@@ -29,7 +29,7 @@ def convert_image_to_base64(image_path):
         return None
 
 # Load background image
-image_base64 = convert_image_to_base64("C:/Users/user/Desktop/IOT PROJECT/images/images/pexels-potsclam-1828305.jpg")
+image_base64 = convert_image_to_base64("C:/Users/user/Desktop/IOT PROJECT/images/pexels-ekamelev-813872.jpg")
 
 # Set up Streamlit UI
 st.set_page_config(page_title="IoT Environmental Dashboard", layout="wide")
@@ -126,11 +126,125 @@ def fetch_latest_data():
 df = fetch_thingspeak_data()
 latest_data = fetch_latest_data()
 
+# Live Sensor Readings Section
+st.write("## 📡 Live Sensor Readings")
+
+if latest_data:
+    # Define custom CSS for sensor cards
+    st.markdown("""
+        <style>
+        .sensor-card {
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            border: 2px solid #ddd;
+        }
+        
+        .sensor-label {
+            font-size: 14px;
+            font-weight: 600;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+        
+        .sensor-value {
+            font-size: 42px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        
+        .sensor-icon {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        
+        .temp-value {
+            color: #E74C3C;
+        }
+        
+        .humidity-value {
+            color: #3498DB;
+        }
+        
+        .battery-value {
+            color: #27AE60;
+        }
+        
+        .motion-value {
+            color: #F39C12;
+        }
+        
+        .sensor-unit {
+            font-size: 18px;
+            color: #555;
+            font-weight: 500;
+        }
+        
+        .sensor-timestamp {
+            font-size: 11px;
+            color: #999;
+            margin-top: 10px;
+            font-style: italic;
+        }
+        </style>
+    """, unsafe_allow_html=True)
+
+    # Create 4 columns for sensor cards
+    col1, col2, col3, col4 = st.columns(4)
+    
+    with col1:
+        st.markdown(f"""
+            <div class='sensor-card'>
+                <div class='sensor-icon'>🌡️</div>
+                <div class='sensor-label'>Temperature</div>
+                <div class='sensor-value temp-value'>{float(latest_data['field2']):.1f}</div>
+                <div class='sensor-unit'>°C</div>
+                <div class='sensor-timestamp'>{latest_data['created_at']}</div>
+            </div>
+        """, unsafe_allow_html=True)
+    
+    with col2:
+        st.markdown(f"""
+            <div class='sensor-card'>
+                <div class='sensor-icon'>💧</div>
+                <div class='sensor-label'>Humidity</div>
+                <div class='sensor-value humidity-value'>{float(latest_data['field3']):.1f}</div>
+                <div class='sensor-unit'>%</div>
+                <div class='sensor-timestamp'>{latest_data['created_at']}</div>
+            </div>
+        """, unsafe_allow_html=True)
+    
+    with col3:
+        st.markdown(f"""
+            <div class='sensor-card'>
+                <div class='sensor-icon'>🔋</div>
+                <div class='sensor-label'>Battery</div>
+                <div class='sensor-value battery-value'>{float(latest_data['field1']):.2f}</div>
+                <div class='sensor-unit'>V</div>
+                <div class='sensor-timestamp'>{latest_data['created_at']}</div>
+            </div>
+        """, unsafe_allow_html=True)
+    
+    with col4:
+        st.markdown(f"""
+            <div class='sensor-card'>
+                <div class='sensor-icon'>⚡</div>
+                <div class='sensor-label'>Motion Events</div>
+                <div class='sensor-value motion-value'>{int(float(latest_data['field4'])) if latest_data['field4'] else 0}</div>
+                <div class='sensor-unit'>events</div>
+                <div class='sensor-timestamp'>{latest_data['created_at']}</div>
+            </div>
+        """, unsafe_allow_html=True)
+
+st.write("---")
+
 # Function to predict time of day
 def predict_time_of_day(df, field):
     df = df.dropna(subset=[field])
-    #df["hour"] = df["received_at"].dt.hour
-    #df.loc[:, "hour"] = df["received_at"].dt.hour
     df = df.copy()  # Make a copy to avoid the warning
     df["hour"] = df["received_at"].dt.hour
     X = df[["hour"]]
@@ -213,16 +327,6 @@ if not df.empty:
             st.markdown(f"<div class='prediction-value'>{value:.2f} %</div>", unsafe_allow_html=True)
             st.markdown("</div>", unsafe_allow_html=True)
 
-# Latest Data Display
-if latest_data:
-    st.write("### 📊 Last Uploaded Data")
-    st.write(f"**Battery Voltage:** {latest_data['field1']} V")
-    st.write(f"**Temperature:** {latest_data['field2']} °C")
-    st.write(f"**Humidity:** {latest_data['field3']} %")
-    st.write(f"**Motion:** {latest_data['field4']}")
-    st.write(f"**Received At:** {latest_data['created_at']}")
-    st.write(f"**Last Battery Percentage:** {latest_data['field5']} %")
-
 # Calculate Daily Averages
 st.write("### 📈 Daily Averages for Temperature, Humidity, and Battery Voltage")
 df['date'] = df['received_at'].dt.date
@@ -244,7 +348,6 @@ st.dataframe(daily_avg, width='stretch')
 # Plot Daily Averages
 st.write("### 📊 Daily Trends")
 if not daily_avg.empty:
-    # Remove emojis from plot titles to avoid font warnings
     plots = [
         ("Date", "Average Temperature (°C)", daily_avg['Average Temperature (°C)'], 'orange', "Daily Average Temperature"),
         ("Date", "Average Humidity (%)", daily_avg['Average Humidity (%)'], 'blue', "Daily Average Humidity"),
@@ -350,4 +453,4 @@ if mqtt_connected:
 else:
     st.info("🔄 Connecting to TTN MQTT broker...")
 
-st.write("🚀 Dashboard Ready — Predictions auto-refresh every 30 seconds.")
+st.write("🚀 Dashboard Ready — Predictions auto-refresh every 120 seconds.")
