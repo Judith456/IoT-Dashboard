@@ -29,7 +29,7 @@ def convert_image_to_base64(image_path):
         return None
 
 # Load background image
-image_base64 = convert_image_to_base64("C:/Users/user/Desktop/IOT PROJECT/images/pexels-lum3n-44775-311039.jpg")
+image_base64 = convert_image_to_base64("C:/Users/user/Desktop/IOT PROJECT/images/images/pexels-potsclam-1828305.jpg")
 
 # Set up Streamlit UI
 st.set_page_config(page_title="IoT Environmental Dashboard", layout="wide")
@@ -88,9 +88,9 @@ TTN_API_KEY = os.getenv("TTN_API_KEY")
 
 st.title("🌡️ Environmental Dashboard📊")
 
-# Auto-refresh every 30 seconds
-count = st_autorefresh(interval=30 * 1000, limit=None, key="datarefresh")
-st.write("🔄 Dashboard refresh interval: 30 seconds")
+# Auto-refresh every 120 seconds
+count = st_autorefresh(interval=120 * 1000, limit=None, key="datarefresh")
+st.write("🔄 Dashboard refresh interval: 120 seconds")
 st.write("---")
 
 # Function to fetch historical data from ThingSpeak
@@ -129,6 +129,9 @@ latest_data = fetch_latest_data()
 # Function to predict time of day
 def predict_time_of_day(df, field):
     df = df.dropna(subset=[field])
+    #df["hour"] = df["received_at"].dt.hour
+    #df.loc[:, "hour"] = df["received_at"].dt.hour
+    df = df.copy()  # Make a copy to avoid the warning
     df["hour"] = df["received_at"].dt.hour
     X = df[["hour"]]
     y = df[field]
