@@ -8,6 +8,4 @@ python-dotenv
 requests
 streamlit-autorefresh
 pillow
-sklearn.linear_model
 dotenv
-matplotlib.pyplot
